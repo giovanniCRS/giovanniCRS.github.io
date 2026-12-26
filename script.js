@@ -133,6 +133,22 @@ const clientProjects = [
         tags: ['Web design', 'Sviluppo web', 'Hosting & cPanel', 'Email', 'Indicizzazione Google', 'Privacy & cookie'],
         url: 'https://www.linaretto.com',
         image: ''
+    },
+    {
+        title: 'Sito vetrina per un produttore di olio extra vergine di oliva',
+        sector: 'Sito vetrina · Food & Beverage',
+        description: 'Progetto seguito dall\'idea alla messa online: sito vetrina responsive a pagina unica, con formati, oli aromatizzati e modulo contatti, che continuo a gestire e mantenere dopo il lancio.',
+        highlights: [
+            'Progettazione e sviluppo del sito vetrina in HTML, CSS e JavaScript, con grafica coordinata al logo e animazioni allo scorrimento',
+            'Pagina unica con storia, prodotto, formati con prezzi, oli aromatizzati e territorio, adattata a computer e telefono',
+            'Modulo contatti con finestra di conferma e protezione antispam, collegato al pulsante "Acquista" di ogni formato',
+            'Acquisto del dominio e pubblicazione su Cloudflare, con aggiornamento automatico da GitHub',
+            'Banner cookie e informativa privacy, con Google Analytics attivo solo dopo il consenso',
+            'Indicizzazione su Google tramite sitemap e Search Console'
+        ],
+        tags: ['Web design', 'Sviluppo web', 'Hosting Cloudflare', 'Modulo contatti', 'Indicizzazione Google', 'Privacy & cookie'],
+        url: 'https://oliocaruso.com',
+        image: ''
     }
 ];
 
